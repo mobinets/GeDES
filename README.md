@@ -1,3 +1,15 @@
+## Paper info
+Please consider citing our paper published at ACM EuroSys 2026:
+```
+@inproceedings{li2026gedes,
+  title={GeDES: GPU-Driven Discrete Event Network Simulator},
+  author={Li, Qinyong and Zhao, Zhiwei and Min, Geyong and Wang, Zi and Fu, Luwei},
+  booktitle={Proceedings of the 21st European Conference on Computer Systems},
+  pages={468--483},
+  year={2026}
+}
+```
+
 ## Prerequisites
 This project uses [CMake](https://cmake.org/) (3.0+) and Ubuntu 22.04 for building and testing.
 It also requires dependencies of [NVIDIA GPU Driver 575+](https://www.nvidia.com/en-us/geforce/drivers/) and [CUDA 11.08+](https://developer.nvidia.com/cuda-11-8-0-download-archive).
